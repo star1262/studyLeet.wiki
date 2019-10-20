@@ -9,8 +9,13 @@
 * Rus : Request Units 
   * Expected performance must be provisioned - database or container 
   * Expressed in RR/s - represents the "cost" of a request in terms of CPU, memory and I/O (추상화 되어서, 5달러치의 RU/s를 청구함
-  * ㅇㅇ
-* 
+  * Performance can be provisioned : 
+    * at the database-level
+    * at the collection-level
+    * or both
+  * Provisioned performance can be changed programmatically with API Calls.
+  * What are Request Units (RUs)
+ 
 
 ## 예제 : blogging platform
 * A website where users can create posts and respond to posts with comments
