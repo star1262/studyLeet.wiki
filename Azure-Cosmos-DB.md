@@ -23,4 +23,8 @@
 ## Azure Portal 
 * Data Explorer 
   * Database UI
-  * 
+
+## Template
+* 프로젝트
+  * server - node <- 백엔드
+  * src - webpack <- 프론트엔드
